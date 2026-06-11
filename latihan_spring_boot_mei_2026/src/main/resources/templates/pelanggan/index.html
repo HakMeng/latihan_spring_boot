@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Manajemen Pelanggan</title>
+</head>
+<body>
+
+<h2>Manajemen Pelanggan</h2>
+
+<a href="/dashboard">Kembali ke Dashboard</a> |
+<a href="/pelanggan/tambah">Tambah Pelanggan</a> |
+<a href="/logout">Logout</a>
+
+<br><br>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Kode</th>
+        <th>Nama Pelanggan</th>
+        <th>Nomor Handphone</th>
+        <th>Alamat</th>
+        <th>Aksi</th>
+    </tr>
+
+    <tr th:each="pelanggan : ${listPelanggan}">
+        <td th:text="${pelanggan.kodePelanggan}"></td>
+        <td th:text="${pelanggan.namaPelanggan}"></td>
+        <td th:text="${pelanggan.noHandphone}"></td>
+        <td th:text="${pelanggan.alamat}"></td>
+        <td>
+            <a th:href="@{/pelanggan/edit/{kode}(kode=${pelanggan.kodePelanggan})}">Edit</a>
+            |
+            <a th:href="@{/pelanggan/hapus/{kode}(kode=${pelanggan.kodePelanggan})}"
+               onclick="return confirm('Yakin ingin menghapus pelanggan ini?')">Hapus</a>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

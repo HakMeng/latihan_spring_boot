@@ -1,0 +1,7 @@
+com\pbo2\tokoelektronikzeus\TokoelektronikzeusApplication.class
+com\pbo2\tokoelektronikzeus\controller\AuthController.class
+com\pbo2\tokoelektronikzeus\model\Barang.class
+com\pbo2\tokoelektronikzeus\controller\BarangController.class
+com\pbo2\tokoelektronikzeus\controller\DashboardController.class
+com\pbo2\tokoelektronikzeus\repository\BarangRepository.class
+com\pbo2\tokoelektronikzeus\service\BarangService.class

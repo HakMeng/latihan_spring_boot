@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Form Pelanggan</title>
+</head>
+<body>
+
+<h2 th:text="${mode == 'tambah'} ? 'Tambah Pelanggan' : 'Edit Pelanggan'"></h2>
+
+<form th:action="${mode == 'tambah'} ? @{/pelanggan/simpan} : @{/pelanggan/update}"
+      th:object="${pelanggan}"
+      method="post">
+
+    <label>Kode Pelanggan</label><br>
+    <input type="text" th:field="*{kodePelanggan}" th:readonly="${mode == 'edit'}"><br><br>
+
+    <label>Nama Pelanggan</label><br>
+    <input type="text" th:field="*{namaPelanggan}"><br><br>
+
+    <label>No. Handphone</label><br>
+    <input type="text" th:field="*{noHandphone}"><br><br>
+
+    <label>Alamat</label><br>
+    <input type="text" th:field="*{alamat}"><br><br>
+    
+    <button type="submit">Simpan</button>
+    <a href="/pelanggan">Batal</a>
+
+</form>
+
+</body>
+</html>

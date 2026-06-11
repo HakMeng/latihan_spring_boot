@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login - Toko Sembako</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="login-page">
+
+<div class="login-card">
+<h2>Login Toko Sembako</h2>
+
+<div class="alert" th:if="${error}" th:text="${error}"></div>
+
+<form action="/login" method="post">
+    <label>Username</label>
+    <input type="text" name="username" placeholder="Masukkan username">
+
+    <label>Password</label>
+    <input type="password" name="password" placeholder="Masukkan password">
+
+    <button type="submit" class="btn">Login</button>
+</form>
+</div>
+</body>
+</html>

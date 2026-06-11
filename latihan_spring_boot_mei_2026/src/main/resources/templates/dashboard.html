@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="dashboard-page">
+
+
+<div class="dashboard-card">
+<h2>Dashboard Toko Sembako</h2>
+
+<p>Selamat datang, <b th:text="${user.namaLengkap}"></b></p>
+
+<ul>
+    <li><a class="this" href="/barang">Manajemen Barang</a></li>
+    <li><a class="this" href="/logout">Logout</a></li>
+</ul>
+
+</div>
+</body>
+</html>
